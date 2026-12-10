@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<ItemGroup Label="ProjectConfigurations"><ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration><ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration></ItemGroup>
+<PropertyGroup Label="Globals"><VCProjectVersion>17.0</VCProjectVersion><Keyword>Win32Proj</Keyword><ProjectGuid>{E3FFDEA6-FBFC-4E05-9E15-32F495D799D6}</ProjectGuid><RootNamespace>OOP_Geometry</RootNamespace><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>true</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><WholeProgramOptimization>true</WholeProgramOptimization><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+<ItemDefinitionGroup><ClCompile><WarningLevel>Level3</WarningLevel><SDLCheck>true</SDLCheck><LanguageStandard>stdcpp17</LanguageStandard><ConformanceMode>true</ConformanceMode></ClCompile></ItemDefinitionGroup>
+<ItemGroup>
+<ClCompile Include="main.cpp" />
+<ClCompile Include="Fractions\Fraction.cpp" />
+<ClCompile Include="Points\Point3D.cpp" />
+<ClCompile Include="Points\Point2D.cpp" />
+<ClCompile Include="Shapes\Circle.cpp" />
+<ClCompile Include="Shapes\Triangle.cpp" />
+<ClCompile Include="Shapes\Rectangle.cpp" />
+</ItemGroup><ItemGroup>
+<ClInclude Include="Fractions\Fraction.h" />
+<ClInclude Include="Points\Point2D.h" />
+<ClInclude Include="Points\Point3D.h" />
+<ClInclude Include="Shapes\Triangle.h" />
+<ClInclude Include="Shapes\Rectangle.h" />
+<ClInclude Include="Shapes\Shape.h" />
+<ClInclude Include="Shapes\Circle.h" />
+</ItemGroup><Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" /></Project>
